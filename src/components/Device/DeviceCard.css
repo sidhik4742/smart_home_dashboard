@@ -1,0 +1,120 @@
+.device-card {
+  background: linear-gradient(180deg, #161b24 0%, #0f1218 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+  padding: 22px;
+  margin: 14px 0;
+  color: #edf2ff;
+  width: 100%;
+  max-width: 420px;
+}
+
+.device-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.device-card__title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.device-card__subtitle {
+  margin: 6px 0 0;
+  color: #a5b4fc;
+  font-size: 14px;
+}
+
+.device-card__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 700;
+  min-width: 84px;
+  text-align: center;
+}
+
+.device-card__badge--online {
+  background: #4ade80;
+  color: #0f172a;
+}
+
+.device-card__badge--offline {
+  background: #f87171;
+  color: #0f172a;
+}
+
+.device-card__badge--unknown {
+  background: #fbbf24;
+  color: #0f172a;
+}
+
+.device-card__meta {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.device-card__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.device-card__button {
+  flex: 1 1 120px;
+  min-width: 110px;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-weight: 700;
+  color: #ffffff;
+  transition: transform 150ms ease, filter 150ms ease;
+}
+
+.device-card__button:hover,
+.device-card__button:focus-visible {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.device-card__button--on {
+  background: #2563eb;
+}
+
+.device-card__button--off {
+  background: #f97316;
+}
+
+.device-card__slider {
+  width: 100%;
+  margin-top: 18px;
+  accent-color: #60a5fa;
+}
+
+.device-card__slider:hover {
+  filter: brightness(1.03);
+}
+
+@media (max-width: 480px) {
+  .device-card {
+    padding: 18px;
+  }
+
+  .device-card__actions {
+    flex-direction: column;
+  }
+}
